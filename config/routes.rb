@@ -1,5 +1,7 @@
 Rails.application.routes.draw do
   get "pages/about"
   root "pages#homepage"
-  resources :ideas
+  resources :ideas do
+    resources :comments
+  end
 end
